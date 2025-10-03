@@ -1,0 +1,107 @@
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 16px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+
+}
+
+ header img{
+    width: 200px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.center {
+    text-align: center;
+    padding: 75px;
+}
+.cursor {
+    display: inline-block;
+    margin-left: 2px;
+    animation: piscar 0.7s infinite;
+}
+@keyframes piscar {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}   
+footer img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+footer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+footer a {
+    margin: 20px;
+    text-align: center;
+}
+footer p {
+    margin:2px; 
+}
+footer p:hover {
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    transition: 0.1s;
+}
+.sobre {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.sobre h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.sobre p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.sobre strong {
+  color: #ccc;
+}
+.contato {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.contato h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: white;
+}
+.caixa-contato p {
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.caixa-contato strong {
+  color: #ccc;
+}
+
